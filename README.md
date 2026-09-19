@@ -8,7 +8,7 @@ LLM-based Nickname Recommendation Web Service
 *   Learning Docker through actual sevice deployment
 
 *   **Development Period**: 5 Days
-*   **URL**: [View Website](http://13.238.182.199:8501/)
+*   **URL**: [View Website](http://3.104.117.29:8501/)
 
 ## ✨ Key Features
 ### Nickname Recommendation
