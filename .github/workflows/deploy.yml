@@ -29,6 +29,7 @@ jobs:
             --instance-ids "${{ secrets.EC2_INSTANCE_ID }}" \
             --document-name "AWS-RunShellScript" \
             --comment "Deploy Docker App" \
+            --timeout-seconds 1800 \
             --parameters 'commands=[
                 "export HOME=/home/ubuntu",
                 "sudo chown -R ubuntu:ubuntu /home/ubuntu/nickname_maker",
@@ -44,7 +45,8 @@ jobs:
 
           aws ssm wait command-executed \
             --command-id $COMMAND_ID \
-            --instance-id "${{ secrets.EC2_INSTANCE_ID }}"
+            --instance-id "${{ secrets.EC2_INSTANCE_ID }}" \
+            --max-attempts 120
 
           aws ssm list-command-invocations \
             --command-id $COMMAND_ID \
