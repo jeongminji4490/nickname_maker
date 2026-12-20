@@ -1,6 +1,6 @@
 from fastapi import FastAPI
-from models.nickname import NicknameRequest, NicknameResponse
-from services.nickname_ai import generate_nickname
+from nickname_maker.models.nickname import NicknameRequest, NicknameResponse
+from nickname_maker.services.nickname_api import generate_nickname
 
 app = FastAPI()
 
@@ -12,4 +12,3 @@ def recommend_nickname(input: NicknameRequest):
         "input": input,
         "categories": gpt_result["categories"]
     }
-

@@ -1,0 +1,8 @@
+/* .retro-select,
+.retro-select .rt-SelectTriggerInner,
+.retro-select .rt-SelectTriggerInner span {
+    font-family: 'Courier New', monospace !important;
+} */
+.radix-themes {
+  --default-font-family: "Courier New", monospace !important;
+}
