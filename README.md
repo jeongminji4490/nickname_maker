@@ -1,3 +1,6 @@
+<img width="1459" height="726" alt="Screenshot 2026-12-20 at 10 27 27 PM" src="https://github.com/user-attachments/assets/c0063821-8014-476f-90c9-1531e6c1873c" />
+
+
 # Nickname Maker
 LLM-based Nickname Recommendation Web Service
 
