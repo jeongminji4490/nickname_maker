@@ -1,3 +1,6 @@
+![Screenshot 2026-12-20 at 10 27 27 PM](https://github.com/user-attachments/assets/cd9770c2-8044-4661-aee6-97baedb14d63)
+
+
 # Nickname Maker
 LLM 기반 영어 닉네임 추천 웹 서비스
 
@@ -9,7 +12,7 @@ LLM 기반 영어 닉네임 추천 웹 서비스
 *   실제 서비스 배포를 통한 Docker 학습 목적
 
 *   **개발기간**: 5 Days
-*   **URL**: [View Website](http://3.104.117.29:8501/)
+*   **URL**: being redesigned..
 
 ## ✨ 주요 기능
 ### 닉네임 추천
