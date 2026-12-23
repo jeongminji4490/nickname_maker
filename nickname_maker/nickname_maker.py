@@ -238,6 +238,7 @@ def index() -> rx.Component:
         background_position="center",
         background_repeat="no-repeat",
         background_attachment="fixed",
+        show_built_with_reflex=False,
     )
 
 app = rx.App(
