@@ -3,7 +3,7 @@ import httpx
 import reflex as rx
 from .schemas import NicknameCategory, NicknameInput
 
-API_URL = os.getenv("NICKNAME_API_URL", "http://fastapi:8000/nickname")
+API_URL = os.getenv("NICKNAME_API_URL", "https://getuniquename.com/nickname")
 
 class State(rx.State):
     name: str = ""
