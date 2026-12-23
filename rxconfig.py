@@ -6,8 +6,6 @@ config = rx.Config(
     deploy_url="https://getuniquename.com",
     cors_allowed_origins=[
         "https://getuniquename.com",
-        "https://getuniquename.com",
-        "http://localhost:3000",
     ],
     plugins=[
         rx.plugins.SitemapPlugin(),

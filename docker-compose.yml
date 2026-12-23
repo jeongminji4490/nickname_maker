@@ -12,12 +12,8 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.reflex
-    command: reflex run --env prod
-    environment:
-      - REFLEX_API_URL=https://getuniquename.com
-      - REFLEX_DEPLOY_URL=https://getuniquename.com
+    command: reflex run --env prod --backend-host 0.0.0.0
     ports:
       - "3000:3000"
-      - "8000:8000"
     depends_on:
       - fastapi
