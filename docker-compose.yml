@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile.api
     command: uvicorn main:app --host 0.0.0.0 --port 8000
     ports:
-      - "8000:8000"
+      - "8001:8000"
     env_file: .env
 
   reflex:
@@ -13,7 +13,10 @@ services:
       context: .
       dockerfile: Dockerfile.reflex
     command: reflex run --env prod
+    environment:
+      - API_URL=https://getuniquename.com
     ports:
       - "3000:3000"
+      - "8000:8000"
     depends_on:
       - fastapi
