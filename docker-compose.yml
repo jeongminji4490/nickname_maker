@@ -14,7 +14,8 @@ services:
       dockerfile: Dockerfile.reflex
     command: reflex run --env prod
     environment:
-      - API_URL=https://getuniquename.com
+      - REFLEX_API_URL=https://getuniquename.com
+      - REFLEX_DEPLOY_URL=https://getuniquename.com
     ports:
       - "3000:3000"
       - "8000:8000"
