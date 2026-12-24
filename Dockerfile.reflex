@@ -11,6 +11,8 @@ RUN pip install --no-cache-dir -r requirements-reflex.txt
 
 COPY . .
 
+ENV REFLEX_SHOW_BUILT_WITH_REFLEX=false
+
 EXPOSE 3000
 
 CMD ["reflex", "run", "--env", "prod"]
